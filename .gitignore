@@ -1,0 +1,42 @@
+# Virtual Environment
+sentinel/
+
+# Environments and Secrets
+.env
+
+# IDE and Cache
+.idea/
+.vscode/
+__pycache__/
+*.pyc
+.pytest_cache/
+
+# Databases & Dynamic Data (Security Risk to push)
+data/*.db
+data/*.json
+id_sequences.csv
+
+# Large ML Models & Weights (Too heavy for Git)
+models/
+yolov10s_openvino_model/
+*.pt
+*.onnx
+
+# Generated Vector Indexes
+faiss/
+index/
+
+# Logs
+logs/
+*.log
+
+# Dynamically Generated Media & Reports
+photos/
+exports/
+temp_exports/
+purge_reports/
+
+# Compiled Binaries & Archives
+*.whl
+*.zip
+advanced_dual_mode_attendance_security_full_*.zip
